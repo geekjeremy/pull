@@ -1,0 +1,5 @@
+#!/bin/bash
+PROJECT_DIR=/Users/geekjeremy/Projects/ollama
+VENV_PYTHON=$PROJECT_DIR/venv/bin/python
+SCRIPT=$PROJECT_DIR/pull.py
+$VENV_PYTHON $SCRIPT $1 $2
